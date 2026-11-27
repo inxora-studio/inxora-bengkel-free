@@ -1,0 +1,163 @@
+.page {
+  margin: 0 auto;
+  width: min(92%, 75rem);
+  padding: clamp(2.5rem, 7vw, 6rem) 0;
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: clamp(2rem, 6vw, 7rem);
+  min-height: 66vh;
+}
+.heading h1 {
+  margin: 0 0 0.8rem;
+  font-size: clamp(3rem, 6vw, 5.7rem);
+  font-weight: 750;
+  line-height: 0.99;
+  letter-spacing: -0.045em;
+}
+.heading p {
+  max-width: 39ch;
+  margin-bottom: 1.25rem;
+  line-height: 1.6;
+}
+.heading a,
+.reset {
+  font: inherit;
+  font-weight: 650;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.list {
+  padding-top: 0.4rem;
+}
+.count {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+.count span {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.86rem;
+}
+.count h2 {
+  font-size: 1.35rem;
+  line-height: 1.15;
+}
+.note {
+  display: grid;
+  grid-template-columns: minmax(0, 0.83fr) minmax(0, 1.17fr);
+  gap: clamp(1.5rem, 6vw, 6rem);
+  padding: clamp(1.35rem, 4vw, 3.7rem);
+  margin-block: 2rem;
+  background: var(--footer);
+  color: var(--paper);
+}
+.note h2 {
+  font-size: clamp(2.55rem, 5vw, 4.8rem);
+  line-height: 1;
+  max-width: 14ch;
+}
+.note p {
+  margin-top: 1rem;
+  max-width: 37ch;
+  color: #e0e5db;
+}
+.paper {
+  background: var(--paper);
+  color: var(--ink);
+  padding: clamp(1.1rem, 2.5vw, 2.3rem);
+  display: grid;
+  gap: 1rem;
+}
+.paper label {
+  display: block;
+  font-weight: 650;
+  font-size: 0.96rem;
+}
+.paper label span {
+  color: var(--muted);
+  font-weight: 400;
+}
+.paper :is(input, textarea) {
+  display: block;
+  min-height: 44px;
+  width: 100%;
+  min-width: 0;
+  margin-top: 0.3rem;
+  padding: 0.65rem 0.75rem;
+  background: white;
+  color: var(--ink);
+  border: 1px solid var(--muted);
+  font: inherit;
+  font-weight: 400;
+  line-height: 1.4;
+  resize: vertical;
+}
+.paper .save {
+  justify-self: start;
+  background: var(--ink);
+  color: white;
+  font-weight: 650;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.6rem 1rem;
+  text-decoration: none;
+}
+.paper .save:disabled {
+  opacity: 0.54;
+  cursor: default;
+}
+.list progress {
+  display: block;
+  width: 100%;
+  height: 6px;
+  margin: 0.65rem 0 1rem;
+  border: none;
+  accent-color: currentColor;
+}
+.line {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.15rem 0;
+  cursor: pointer;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 24%, transparent);
+}
+.line input {
+  width: 1.3rem;
+  height: 1.3rem;
+  flex-shrink: 0;
+  accent-color: currentColor;
+  margin-top: 0.22rem;
+  cursor: pointer;
+}
+.line strong {
+  display: block;
+  font-size: 1.1rem;
+  line-height: 1.35;
+}
+.expl {
+  display: block;
+  max-width: 52ch;
+  margin-top: 0.35rem;
+  line-height: 1.5;
+}
+.reset {
+  margin-top: 0.65rem;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+@media (max-width: 48rem) {
+  .page,
+  .note {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}

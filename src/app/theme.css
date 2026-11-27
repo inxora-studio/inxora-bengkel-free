@@ -1,0 +1,13 @@
+:root {
+  --ink: #181e1e;
+  --paper: #f5f5ef;
+  --panel: #e5e9e0;
+  --footer: #172221;
+  --acid: #e5fa6d;
+  --line: #bdc3b6;
+  --muted: #45524f;
+  --display: "Panel", "Arial Narrow", sans-serif;
+  --body: Arial, Helvetica, sans-serif;
+  --measure: 84rem;
+  --ease: cubic-bezier(0.18, 0.77, 0.22, 1);
+}

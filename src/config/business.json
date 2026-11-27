@@ -1,0 +1,15 @@
+{
+  "name": "Garis Panel",
+  "description": "Studio detailing mobil di Bandung. Pilih perawatan bodi, kabin, atau velg lalu tanyakan jadwal pengerjaan.",
+  "locale": "id-ID",
+  "whatsapp": "",
+  "email": "",
+  "city": "Bandung",
+  "address": "Area Ciumbuleuit, Bandung",
+  "openingHours": [
+    { "days": "Selasa sampai Sabtu", "time": "09.00 – 17.00" },
+    { "days": "Minggu", "time": "09.00 – 14.00" },
+    { "days": "Senin", "time": "Tutup" }
+  ],
+  "demo": true
+}
